@@ -1,4 +1,18 @@
+<div align="center">
+
 # deck
+
+**A touch control surface for any phone, tablet or browser, served over the LAN.**<br>
+The companion app of [Agent OS](https://github.com/abzu-studio/agent-os), on its own.
+
+[![Release](https://img.shields.io/github/v/release/abzu-studio/mini-releases-deck?label=release&color=3341c9&style=flat-square)](https://github.com/abzu-studio/mini-releases-deck/releases/latest)
+[![Signed](https://img.shields.io/badge/builds-signed-3341c9?style=flat-square)](https://github.com/abzu-studio/agent-os/blob/main/docs/supply-chain.md#tool-releases)
+[![Rust](https://img.shields.io/badge/rust-LTO-0c1117?style=flat-square)](https://github.com/abzu-studio/agent-os/tree/main/tools/crates/deck)
+[![License: MIT](https://img.shields.io/badge/license-MIT-0c1117?style=flat-square)](LICENSE)
+
+[Install](#install) · [Releases](https://github.com/abzu-studio/mini-releases-deck/releases) · [Agent OS](https://github.com/abzu-studio/agent-os) · [Issues](https://github.com/abzu-studio/agent-os/issues)
+
+</div>
 
 The Agent OS companion app: a web app the machine serves on the LAN for any
 phone, tablet or browser, added to the home screen so it opens full screen
@@ -8,7 +22,7 @@ Gauge (tasks), Pair (Bluetooth), Scope (voice), Desktop, Tune (music), Snip (cli
 Seek (palette), Dial (settings), Glance (activity), Snapshots, Toss (AirDrop), Beam (cast)
 and Post (mail).
 
-![A tour of the companion app's tabs](../../../docs/media/companion-tour.gif)
+![A tour of the companion app's tabs](https://github.com/abzu-studio/agent-os/raw/main/docs/media/companion-tour.gif)
 
 ## Use it
 
@@ -72,19 +86,19 @@ straight to the device. Tap a hardware strip's device line for its
 device list (Default, None, every device, as in the window). Tap a preset to
 load it, hold it to save.
 
-**Gauge tab** ([gauge](../gauge/README.md)): the four graphs, CPU as LED
+**Gauge tab** ([gauge](https://github.com/abzu-studio/agent-os/tree/main/tools/crates/gauge/README.md)): the four graphs, CPU as LED
 columns, memory as a waffle, GPU as an area and the one power total as bars.
 CPU, memory and GPU show the AI agents' part in yellow, with its own number,
 and agent processes are named in yellow. Tap a graph for its processes, most first; hold a row's End to stop it, and
 again for kill -9. deck runs `gauge --feed` only while the tab is open, so
 gauge keeps its own access to the power counters.
 
-**Pair tab** ([pair](../pair/README.md)): power and Scan, your
+**Pair tab** ([pair](https://github.com/abzu-studio/agent-os/tree/main/tools/crates/pair/README.md)): power and Scan, your
 devices and the ones nearby. Tap one to connect or disconnect (a new one
 pairs, is trusted, then connects); hold it to forget it. Devices that need a
 code confirmed pair from the desktop panel, which holds the pairing agent.
 
-**Scope tab** ([scope](../scope/README.md), module `claude`): what voice is doing, the
+**Scope tab** ([scope](https://github.com/abzu-studio/agent-os/tree/main/tools/crates/scope/README.md), module `claude`): what voice is doing, the
 conversation with the figures the agent drew, and its settings (voice, Claude
 model, spoken or text replies), as the parley module. **Talk** starts or
 stops listening, as a tap of Super+Space; the field under the conversation
@@ -99,13 +113,13 @@ does, and **Lock** locks the desktop, as Super+L does (unlocking takes the
 password at the desktop). Driven over Hyprland's IPC; the event socket is read only while the
 tab is open.
 
-**Games tab** (module `gaming`, [gaming](../../../docs/gaming.md)): the
+**Games tab** (module `gaming`, [gaming](https://github.com/abzu-studio/agent-os/blob/main/docs/gaming.md)): the
 desktop's Steam games, last played first, with their size; tap one to play it on
 the desktop (Steam starts first if it is closed), or **Open Steam** and **Big
 Picture** for the couch. Read from Steam's own library files, so it needs no
 Steam account access; shows only where Steam is installed.
 
-**Tune tab** (module `tune`, [tune](../tune/README.md)): YouTube
+**Tune tab** (module `tune`, [tune](https://github.com/abzu-studio/agent-os/tree/main/tools/crates/tune/README.md)): YouTube
 Music's now playing with seek, transport, like and volume. On the right:
 search, your home feed (shelves of songs, mixes and albums), Library (your
 account's playlists), Likes and Up next. Tap a song to play it with its radio;
@@ -113,12 +127,12 @@ an album or playlist opens, and its songs play on through it, as liked songs
 play on through your likes. Sign in from Library: Google's sign-in page opens
 on the desktop.
 
-**Snip tab** ([snip](../snip/README.md)): the desktop's clipboard
+**Snip tab** ([snip](https://github.com/abzu-studio/agent-os/tree/main/tools/crates/snip/README.md)): the desktop's clipboard
 history, newest first, live. Tap an entry to copy it on the desktop again,
 × to forget it. Write or paste text to send it to the desktop clipboard,
 capture the desktop's focused screen, or hold to clear the history.
 
-**Seek tab** ([seek](../seek/README.md)): the desktop's command palette.
+**Seek tab** ([seek](https://github.com/abzu-studio/agent-os/tree/main/tools/crates/seek/README.md)): the desktop's command palette.
 Search apps, open windows, settings, keybinds, recent files and the clipboard
 with the same fuzzy matching (matched letters lit), filter by kind, and tap
 one to see it large beside the list: its facts, text, workspace map or
@@ -128,18 +142,18 @@ screen a tap runs it straight away. Sums and conversions answer as you type
 (worked out by seek's calculator inside deck), and with a query the last
 row asks your AI agent: it opens on the desktop with it.
 
-**Glance tab** (module `activity`, [glance](../glance/README.md)): what
+**Glance tab** (module `activity`, [glance](https://github.com/abzu-studio/agent-os/tree/main/tools/crates/glance/README.md)): what
 each AI agent session on the desktop is doing (any agent), with Allow and Deny on a
 permission request, then the notification center: tap a notification to open
 it, × to dismiss it, its action buttons, or Clear all. It follows glance's
 `org.agentos.Live` D-Bus interface, so the desktop and the tablet always agree.
 
-**Snapshots tab** ([snapshots](../../../docs/snapshots.md)): the system
+**Snapshots tab** ([snapshots](https://github.com/abzu-studio/agent-os/blob/main/docs/snapshots.md)): the system
 snapshots, newest first, each named by what came next ("Before pacman -Syu")
 with the packages it changed. **Take a snapshot** takes one now; it is in the
 boot menu by the time the list shows it. snapper answers for users in `wheel`.
 
-**Toss tab** (module `toss`, [toss](../toss/README.md)): turn
+**Toss tab** (module `toss`, [toss](https://github.com/abzu-studio/agent-os/tree/main/tools/crates/toss/README.md)): turn
 receiving on for 10 minutes or off, Accept or Decline what an iPhone, iPad or
 Mac sends (the same prompt as the desktop's notification), and the files and
 links received: tap one to open it on the desktop, or **AirDrop…** to send it
@@ -209,3 +223,23 @@ read and written with scope's own `conf.rs`, included by path.
 opens TCP 7700 to the local network only.
 
 To turn the companion off: `systemctl --user disable --now deck.socket`.
+
+## Install
+
+In [Agent OS](https://github.com/abzu-studio/agent-os) it is already there. On its own, on any x86-64 Linux with
+a Wayland desktop: download the latest release, check its signature against
+the Agent OS release key, and put it on your `PATH`.
+
+```sh
+u=https://github.com/abzu-studio/mini-releases-deck/releases/latest/download
+curl -fLO $u/deck-x86_64.tar.gz -fLO $u/SHA256SUMS -fLO $u/SHA256SUMS.sig
+curl -fLo release-signers https://raw.githubusercontent.com/abzu-studio/agent-os/main/.github/release-signers
+ssh-keygen -Y verify -f release-signers -I release@agent-os -n file -s SHA256SUMS.sig < SHA256SUMS && sha256sum -c --ignore-missing SHA256SUMS
+tar xf deck-x86_64.tar.gz && install -Dm755 -t ~/.local/bin deck/deck
+```
+
+## Source
+
+This repository is a read-only mirror of
+[`tools/crates/deck`](https://github.com/abzu-studio/agent-os/tree/main/tools/crates/deck), updated on every change
+to it. Issues, ideas and pull requests go to [Agent OS](https://github.com/abzu-studio/agent-os).
